@@ -4,13 +4,32 @@
 To connect computers in multiple networks using Distance Vector Routing Protocol and to verify the connectivity between computers.
 # EQUIPMENTS REQUIRED:
 
+| S.NO | NAME | QUANTITY |
+|---:|---|---:|
+| 1 | Desktop computer | 4 |
+| 2 | Cisco 1800 router | 2 |
+| 3 | DCE-DTE cable | 1 |
+| 4 | Cisco 2900 switch | 2 |
+| 5 | CAT 6 patch cable | 6 |
+| 6 | Console cable | 2 |
 
 
 # IP ASSIGNMENT:
 
 
+| NAME | IP ADDRESS | SUBNET MASK | NETWORK | CLASS | GATEWAY |
+|---|---|---|---|---|---|
+| PC0 | 192.168.0.1 | 255.255.255.0 | 192.168.0.0 | C | 192.168.0.200 |
+| PC1 | 192.168.0.2 | 255.255.255.0 | 192.168.0.0 | C | 192.168.0.200 |
+| PC2 | 192.168.2.1 | 255.255.255.0 | 192.168.2.0 | C | 192.168.1.200 |
+| PC3 | 192.168.2.2 | 255.255.255.0 | 192.168.2.0 | C | 192.168.1.200 |
+| ROUTER 0 / INTER F 0/0 | 192.168.0.200 | 255.255.255.0 | 192.168.0.0 | C | — |
+| ROUTER 0 / SERIAL 2/0 | 192.168.1.1 | 255.255.255.0 | 192.168.1.0 | C | — |
+| ROUTER 1 / INTER F 0/0 | 192.168.2.200 | 255.255.255.0 | 192.168.2.0 | C | — |
+| ROUTER 1 / SERIAL 2/0 | 192.168.1.2 | 255.255.255.0 | 192.168.1.0 | C | — |
 
 # NETWORK DIAGRAM:
+<img width="4080" height="1884" alt="8ba402f8-272a-4f87-aa8f-818e7d94d3bd" src="https://github.com/user-attachments/assets/cf82acc7-c7ac-4f4f-8a1a-e91519e22459" />
 
 
 # PROCEDURE:
@@ -81,8 +100,7 @@ You can also check connectivity between the PCs on different networks to ensure 
 •	Similarly, you can ping between other PCs (e.g., from PC2 to PC5) to verify network connective
  
 # OUTPUT
-
-
+<img width="1599" height="923" alt="image" src="https://github.com/user-attachments/assets/e60adbd2-5677-468c-87c8-71fb491c8c50" />
 
 # RESULT:
 
